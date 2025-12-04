@@ -13,8 +13,8 @@
 ## Architecture
 
 ### Frontend (Next.js)
-- **Framework**: Next.js 16 with React 19
-- **Styling**: Tailwind CSS 4
+- **Framework**: Next.js
+- **Styling**: Tailwind CSS
 - **Key Libraries**: 
   - `axios` for API communication
   - `react-webcam` for camera capture
@@ -66,8 +66,8 @@ hearsight/
 
 ### Prerequisites
 
-- **Node.js** 18+ and npm
-- **Python** 3.8+
+- **Node.js** 20+ and npm
+- **Python** 3.13+
 - **Git**
 
 ### Installation
