@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+ultralytics
+sqlalchemy
+pandas
+openpyxl
+python-multipart
